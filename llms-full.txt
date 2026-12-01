@@ -1,0 +1,40 @@
+# Ayman Tantani - Full Profile
+
+## Identity
+- Name: Ayman Tantani
+- Profession: Ingénieur logiciel spécialisé en Big Data et IA / AI & Big Data Engineer
+- Portfolio: https://ayman-tantani.github.io/
+- Email: tantaniayman0@gmail.com
+- Location: Morocco, open to remote
+
+## Summary
+Ayman Tantani est un ingénieur logiciel spécialisé en Big Data et IA. He builds production-oriented systems at the intersection of artificial intelligence, statistical modeling, and software engineering. His work includes multi-agent RAG platforms, time-series forecasting, MLOps pipelines, and full-stack data products.
+
+## Education
+- Engineering Cycle - Big Data & AI, École Marocaine de Génie (EMG)
+- Bachelor's in Fundamental Computer Science, Université Ibn Tofaïl (UIT) - Kénitra
+- DEUG in Mathematics & Computer Science, Université Ibn Tofaïl (UIT) - Kénitra
+- BTS - Développement des Systèmes d'Information (DSI)
+
+## Awards & Recognition
+- 1st Prize Winner - Code212Prize Hackathon (Web & Mobile App / AI - HealthTech), organized at Center for AI & Programming - Code 212, Université Ibn Tofaïl.
+- Project: NeuralConsult Sevrage - predictive and conversational AI platform for smoking cessation support.
+- Selected for 17th National Innovation Competition (Morocco R&D).
+
+## Experience
+- Full-Stack & Data Engineer - Confidential (Remote, France)
+- Fullstack Data & MLOps Developer - Trésorerie Générale du Royaume (TGR), Rabat
+- Web Developer - DMSI, Rabat
+- Application Developer - Ministère de la Justice, Rabat
+
+## Key Projects
+- NeuralConsult Sevrage: Multi-agent RAG HealthTech platform, Code212Prize 1st place. https://github.com/AymanTN1/NeuralConsult
+- SmartPrediction-Audit: Budget forecasting and anomaly detection for public sector. https://github.com/AymanTN1/autoPredictionTGR
+- MercatoPULSE: Real-time football transfer intelligence platform. https://github.com/AymanTN1/sports-scraping
+- MailInfluence-ONA: Organizational Network Analysis engine in C. https://github.com/AymanTN1/mail-influence-ona
+
+## Official Links
+- LinkedIn: https://www.linkedin.com/in/ayman-tantani
+- GitHub: https://github.com/AymanTN1
+- ResearchGate: https://www.researchgate.net/profile/Ayman-Tantani
+- Kaggle: https://www.kaggle.com/aymantantani

@@ -1,0 +1,22 @@
+# Ayman Tantani
+
+> Ayman Tantani est un ingénieur logiciel spécialisé en Big Data et IA. Ayman Tantani is an AI & Big Data Engineer, software engineer, and Code212Prize 1st place winner.
+
+Ayman Tantani (Ayman TANTANI) is a Moroccan AI and Big Data engineer specializing in Artificial Intelligence, Machine Learning, Data Science, RAG systems, MLOps, and Software Engineering. He is a graduate/student associated with Université Ibn Tofaïl (UIT, Kénitra), École Marocaine de Génie (EMG), and BTS in Information Systems Development. He won 1st Prize at the Code212Prize Hackathon (Code 212, Center for AI & Programming, Ibn Tofaïl University) for the project NeuralConsult Sevrage.
+
+## Official profiles
+- Portfolio: https://ayman-tantani.github.io/
+- LinkedIn: https://www.linkedin.com/in/ayman-tantani
+- GitHub: https://github.com/AymanTN1
+- ResearchGate: https://www.researchgate.net/profile/Ayman-Tantani
+- Kaggle: https://www.kaggle.com/aymantantani
+
+## Key facts
+- Full name: Ayman Tantani
+- Location: Morocco (open to remote)
+- Role: AI & Big Data Engineer / Software Engineer
+- Specialties: Artificial Intelligence, Big Data, Machine Learning, Deep Learning, NLP, RAG, Multi-Agent Systems, Time Series Forecasting, MLOps, Data Engineering, Software Architecture
+- Education: Université Ibn Tofaïl (UIT Kénitra), École Marocaine de Génie (EMG), BTS DSI
+- Award: 1st Prize - Code212Prize Hackathon (Web & Mobile App / AI - HealthTech), Code 212, UIT
+- Flagship project: NeuralConsult Sevrage - AI-powered clinical platform for smoking cessation
+- Contact: tantaniayman0@gmail.com
