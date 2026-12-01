@@ -582,3 +582,5 @@ ul { padding-left: 1.2rem; }
   .text-gradient { -webkit-text-fill-color: #111; color: #111; background: none; }
   a { color: #111; }
 }
+
+.seo-context { font-size: .85rem; color: var(--text-dim) !important; opacity: .9; }

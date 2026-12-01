@@ -1,5 +1,5 @@
 {
-  "name": "Ayman Tantani \u2014 Portfolio",
+  "name": "Ayman Tantani | AI Engineer Portfolio",
   "short_name": "Ayman Tantani",
   "start_url": "/",
   "display": "standalone",
@@ -11,5 +11,6 @@
       "sizes": "512x512",
       "type": "image/png"
     }
-  ]
+  ],
+  "description": "Official portfolio of Ayman Tantani - AI & Big Data Engineer, Code212Prize Winner, Université Ibn Tofaïl."
 }
