@@ -47,9 +47,11 @@
       nc_a3: "<strong>AI Service:</strong> Python FastAPI, LangChain RAG, ChromaDB, Google/Groq LLM integration, document-grounded answers.",
       nc_a4: "<strong>ML Vision:</strong> Predictive relapse scoring (IRR) combining NLP sentiment, craving history, stress variation, and SOS frequency.",
       nc_repo: "View Repository", nc_demo: "Live Demo", nc_doc: "Case Study MD",
-            nc_gal_eyebrow: "Product preview",
-      nc_gal_title: "Platform architecture & clinical workflow",
-      nc_gallery_note: "Selected visuals from the Code212 presentation. Full documentation and product screenshots will be expanded progressively.",
+            nc_impact_eyebrow: "Impact & recognition",
+      nc_impact_title: "Built in 8 weeks, awarded 1st place",
+      nc_i1: "1st Prize Winner — Web & Mobile App / AI - HealthTech",
+      nc_i2: "Developed at the Center for AI & Programming, Ibn Tofaïl University",
+      nc_i3: "Selected for the 17th National Innovation Competition (Morocco R&D)",
       projsec_eyebrow: "GitHub Projects",
       projsec_title: 'Projects built, shipped, and <span class="text-gradient">continuously improved</span>',
       projsec_intro: "A curated selection from my GitHub repositories. Each card links to source code and demos where available; detailed case studies and documentation can be added progressively.",
@@ -161,9 +163,11 @@
       nc_a3: "<strong>Service IA :</strong> Python FastAPI, RAG LangChain, ChromaDB, intégration LLM Google/Groq, réponses fondées sur documents.",
       nc_a4: "<strong>Vision ML :</strong> Score prédictif de rechute (IRR) combinant sentiment NLP, historique cravings, variation du stress et fréquence SOS.",
       nc_repo: "Voir le dépôt", nc_demo: "Démo live", nc_doc: "Étude de cas MD",
-            nc_gal_eyebrow: "Aperçu produit",
-      nc_gal_title: "Architecture plateforme & workflow clinique",
-      nc_gallery_note: "Visuels sélectionnés de la présentation Code212. La documentation complète et les captures produit seront enrichies progressivement.",
+            nc_impact_eyebrow: "Impact & reconnaissance",
+      nc_impact_title: "Construit en 8 semaines, primé 1er prix",
+      nc_i1: "1er Prix — Web & Mobile App / IA - HealthTech",
+      nc_i2: "Développé au Center for AI & Programming, Université Ibn Tofaïl",
+      nc_i3: "Sélectionné au 17e Concours National de l’Innovation (R&D Maroc)",
       projsec_eyebrow: "Projets GitHub",
       projsec_title: 'Projets conçus, livrés et <span class="text-gradient">améliorés en continu</span>',
       projsec_intro: "Une sélection de mes dépôts GitHub. Chaque carte renvoie au code source et aux démos disponibles ; les études de cas détaillées seront ajoutées progressivement.",
@@ -293,6 +297,16 @@
           bootstrap.Collapse.getOrCreateInstance(navCollapse).hide();
         }
       });
+    });
+  }
+
+  // ---- Hackathon carousel counter ----
+  const hackCarousel = document.getElementById('hackCarousel');
+  const hackCount = document.getElementById('hackCarouselCount');
+  if (hackCarousel && hackCount) {
+    const items = hackCarousel.querySelectorAll('.carousel-item').length;
+    hackCarousel.addEventListener('slid.bs.carousel', (e) => {
+      hackCount.textContent = `${e.to + 1} / ${items}`;
     });
   }
 

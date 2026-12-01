@@ -319,8 +319,25 @@
             </div>
             <div class="col-lg-5">
               <div class="hack-side">
-                <div class="hack-side-banner">
-                  <img src="assets/media/code212-banner.webp" alt="Code 212 - Center for AI & Programming at Ibn Tofaïl University" width="851" height="315" loading="lazy" decoding="async">
+                <div id="hackCarousel" class="carousel slide hack-carousel" data-bs-ride="false" aria-label="Code212Prize moments">
+                  <div class="carousel-inner">
+                    <div class="carousel-item active">
+                      <img src="assets/media/code212-slide1.webp" class="d-block w-100" alt="NeuralConsult Sevrage presentation slide at Code212Prize" width="1600" height="900" loading="lazy" decoding="async">
+                    </div>
+                    <div class="carousel-item">
+                      <img src="assets/media/code212-moment-2.webp" class="d-block w-100" alt="Code212Prize ceremony moment" width="1600" height="1200" loading="lazy" decoding="async">
+                    </div>
+                    <div class="carousel-item">
+                      <img src="assets/media/code212-moment-1.webp" class="d-block w-100" alt="Code212Prize award moment" width="1200" height="1600" loading="lazy" decoding="async">
+                    </div>
+                  </div>
+                  <button class="carousel-control-prev" type="button" data-bs-target="#hackCarousel" data-bs-slide="prev" aria-label="Previous photo">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  </button>
+                  <button class="carousel-control-next" type="button" data-bs-target="#hackCarousel" data-bs-slide="next" aria-label="Next photo">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  </button>
+                  <div class="hack-carousel-count"><span id="hackCarouselCount">1 / 3</span></div>
                 </div>
                 <div class="hack-side-info">
                   <div class="hack-side-info-icon">
@@ -380,14 +397,17 @@
             </article>
           </div>
           <div class="col-lg-5 reveal">
-            <div class="hack-gallery">
-              <div class="hack-gallery-head">
-                <p class="eyebrow mb-2" data-i18n="nc_gal_eyebrow">Product preview</p>
-                <h4 class="hack-gallery-title" data-i18n="nc_gal_title">Platform architecture &amp; clinical workflow</h4>
+            <div class="hack-impact-card">
+              <p class="eyebrow mb-2" data-i18n="nc_impact_eyebrow">Impact & recognition</p>
+              <h4 class="hack-gallery-title mb-3" data-i18n="nc_impact_title">Built in 8 weeks, awarded 1st place</h4>
+              <ul class="impact-list">
+                <li><span class="impact-k">Code212Prize</span><span class="impact-v" data-i18n="nc_i1">1st Prize Winner — Web & Mobile App / AI - HealthTech</span></li>
+                <li><span class="impact-k">Code 212 · UIT</span><span class="impact-v" data-i18n="nc_i2">Developed at the Center for AI & Programming, Ibn Tofaïl University</span></li>
+                <li><span class="impact-k">R&D</span><span class="impact-v" data-i18n="nc_i3">Selected for the 17th National Innovation Competition (Morocco R&D)</span></li>
+              </ul>
+              <div class="impact-tags skill-tags mt-3">
+                <span>HealthTech</span><span>RAG</span><span>Clinical AI</span><span>Production MVP</span>
               </div>
-              <img src="assets/media/nc-image84.webp" alt="NeuralConsult architecture and workflow overview" class="hack-gal-img" width="1600" height="900" loading="lazy" decoding="async">
-              <img src="assets/media/nc-image45.webp" alt="NeuralConsult platform interface preview" class="hack-gal-img" width="1600" height="900" loading="lazy" decoding="async">
-              <p class="hack-gal-note" data-i18n="nc_gallery_note">Selected visuals from the Code212 presentation. Full documentation and product screenshots will be expanded progressively.</p>
             </div>
           </div>
         </div>
