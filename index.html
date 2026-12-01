@@ -86,7 +86,8 @@
           <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
             <li class="nav-item"><a class="nav-link" href="#about" data-i18n="nav_about">About</a></li>
             <li class="nav-item"><a class="nav-link" href="#competencies" data-i18n="nav_competencies">Competencies</a></li>
-            <li class="nav-item"><a class="nav-link" href="#work" data-i18n="nav_work">Work</a></li>
+            <li class="nav-item"><a class="nav-link" href="#hackathon" data-i18n="nav_hackathon">Hackathon</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects" data-i18n="nav_projects">Projects</a></li>
             <li class="nav-item"><a class="nav-link" href="#timeline" data-i18n="nav_timeline">Journey</a></li>
             <li class="nav-item"><a class="nav-link" href="#certifications" data-i18n="nav_certs">Certifications</a></li>
             <li class="nav-item"><a class="nav-link" href="#contact" data-i18n="nav_contact">Contact</a></li>
@@ -117,7 +118,7 @@
             <p class="hero-lead reveal" data-i18n="hero_lead">I build production-oriented systems at the intersection of artificial intelligence, statistical modeling, and software engineering. From mathematical foundations to deployed APIs, I turn complex problems into reliable, scalable solutions.</p>
             <div class="d-flex flex-wrap gap-2 mt-4 reveal">
               <a class="btn btn-primary-glow" href="#contact" data-i18n="hero_cta_contact">Get in touch</a>
-              <a class="btn btn-ghost" href="#work" data-i18n="hero_cta_work">View my work</a>
+              <a class="btn btn-ghost" href="#projects" data-i18n="hero_cta_work">View my work</a>
             </div>
             <div class="hero-socials reveal" aria-label="Profile links">
               <a href="https://www.linkedin.com/in/ayman-tantani" target="_blank" rel="noopener noreferrer me" aria-label="LinkedIn" class="social-icon">
@@ -297,111 +298,172 @@
       </div>
     </section>
 
-    <!-- FEATURED WORK -->
-    <section id="work" class="section-pad section-alt">
+
+    <!-- HACKATHON SPOTLIGHT -->
+    <section id="hackathon" class="section-pad section-alt">
       <div class="container">
         <div class="section-heading center reveal">
-          <p class="eyebrow" data-i18n="work_eyebrow">Featured engineering &amp; research work</p>
-          <h2 class="section-title" data-i18n="work_title">Projects with <span class="text-gradient">technical depth</span> and real impact</h2>
-          <p class="section-intro" data-i18n="work_intro">A selection of work where architecture decisions, modeling rigor, and production constraints shaped the outcome.</p>
+          <p class="eyebrow" data-i18n="hack_eyebrow">Hackathon Spotlight</p>
+          <h2 class="section-title" data-i18n="hack_title">Code212Prize Winner — <span class="text-gradient">NeuralConsult Sevrage</span></h2>
+          <p class="section-intro" data-i18n="hack_intro">1st Prize at the Code212Prize Hackathon (Web & Mobile App / AI - HealthTech), organized at the Center for AI &amp; Programming - Code 212, Ibn Tofaïl University. 8 weeks of intensive work to build a robust, production-oriented HealthTech solution.</p>
         </div>
 
-        <!-- Project 1: NeuralConsult -->
-        <article class="project-feature reveal">
+        <div class="hackathon-hero reveal">
           <div class="row g-0 align-items-stretch">
-            <div class="col-lg-6">
-              <div class="pf-media">
-                <img src="assets/media/code212-ceremony.webp" alt="Code212Prize ceremony - Ayman Tantani winning 1st prize" width="1200" height="800" loading="lazy" decoding="async">
-                <div class="pf-media-overlay">
-                  <span class="pf-badge" data-i18n="proj1_badge">🏆 1st Prize Winner</span>
-                </div>
-                <img src="assets/media/code212-presentation.webp" alt="NeuralConsult Sevrage presentation at Code212Prize" class="pf-media-inset" width="480" height="320" loading="lazy" decoding="async">
+            <div class="col-lg-7">
+              <div class="hack-media-main">
+                <img src="assets/media/code212-ceremony.webp" alt="Ayman Tantani receiving 1st prize at Code212Prize Hackathon" width="1600" height="1067" loading="lazy" decoding="async">
+                <div class="hack-badge"><span data-i18n="hack_badge">🏆 1st Prize Winner — Code212Prize</span></div>
               </div>
             </div>
-            <div class="col-lg-6">
-              <div class="pf-content">
-                <p class="pf-label" data-i18n="proj1_label">Code212Prize Hackathon · HealthTech / AI</p>
-                <h3 class="pf-title" data-i18n="proj1_title">NeuralConsult Sevrage</h3>
-                <p class="pf-subtitle" data-i18n="proj1_subtitle">Multi-Agent RAG Platform for Smoking Cessation</p>
-                <p class="pf-desc" data-i18n="proj1_desc">A production-oriented HealthTech ecosystem supporting continuous smoking cessation care through teleconsultation, medical follow-up, and an always-available AI assistant. Built end-to-end during 8 intensive weeks at the Center for AI &amp; Programming - Code 212, Ibn Tofaïl University.</p>
-                <ul class="pf-points">
-                  <li data-i18n="proj1_p1"><strong>Multi-Agent RAG:</strong> 24/7 patient support, medical assessment guidance, and risk-aware interactions.</li>
-                  <li data-i18n="proj1_p2"><strong>Product scope:</strong> Teleconsultations, appointment management, patient monitoring, and psychological support.</li>
-                  <li data-i18n="proj1_p3"><strong>Real-world focus:</strong> Designed as a robust, fully production-oriented software solution, not a demo.</li>
-                </ul>
-                <div class="skill-tags">
-                  <span>Multi-Agent RAG</span><span>NLP</span><span>HealthTech</span><span>Full-Stack</span><span>Teleconsultation</span>
-                </div>
+            <div class="col-lg-5">
+              <div class="hack-side">
+                <img src="assets/media/code212-presentation.webp" alt="NeuralConsult Sevrage presentation during Code212Prize" width="1200" height="800" loading="lazy" decoding="async">
+                <div class="hack-side-caption" data-i18n="hack_caption">Pitch day &amp; project presentation at Code 212, Ibn Tofaïl University.</div>
               </div>
             </div>
           </div>
-        </article>
+        </div>
 
-        <!-- Project 2: SmartPrediction -->
-        <article class="project-feature reveal">
-          <div class="row g-0 align-items-stretch flex-lg-row-reverse">
-            <div class="col-lg-6">
-              <div class="pf-media pf-media-gradient">
-                <div class="pf-visual">
-                  <div class="pf-visual-icon">
-                    <svg viewBox="0 0 24 24" width="64" height="64" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M3 3v18h18"/><path d="M7 16l4-6 4 3 5-8"/></svg>
-                  </div>
-                  <div class="pf-visual-stats">
-                    <div class="pvs"><span class="pvs-v">6</span><span class="pvs-l" data-i18n="pvs_models">ML/DL Models</span></div>
-                    <div class="pvs"><span class="pvs-v">CI/CD</span><span class="pvs-l" data-i18n="pvs_pipeline">Automated Pipeline</span></div>
-                    <div class="pvs"><span class="pvs-v">XAI</span><span class="pvs-l" data-i18n="pvs_audit">Audit &amp; Explainability</span></div>
-                  </div>
-                </div>
-                <div class="pf-media-overlay">
-                  <span class="pf-badge subtle" data-i18n="proj2_badge">TGR · Public Sector</span>
-                </div>
+        <div class="row g-4 mt-1">
+          <div class="col-lg-7 reveal">
+            <article class="case-card">
+              <p class="pf-label" data-i18n="nc_label">Case Study · HealthTech / Clinical AI</p>
+              <h3 class="case-title" data-i18n="nc_title">NeuralConsult Sevrage</h3>
+              <p class="case-sub" data-i18n="nc_sub">Predictive &amp; Conversational AI Platform for Smoking Cessation Support</p>
+              <p class="text-secondary" data-i18n="nc_desc">NeuralConsult Sevrage is an intelligent digital ecosystem designed to support addiction cessation with continuous, clinically grounded assistance. It combines a RAG medical assistant, predictive relapse signals, personalized roadmaps, and a doctor dashboard for longitudinal follow-up.</p>
+
+              <div class="case-grid">
+                <div class="case-point"><div class="case-point-k">24/7</div><div class="case-point-l" data-i18n="nc_k1">AI Clinical Assistant</div></div>
+                <div class="case-point"><div class="case-point-k">RAG</div><div class="case-point-l" data-i18n="nc_k2">Grounded Medical Answers</div></div>
+                <div class="case-point"><div class="case-point-k">IRR</div><div class="case-point-l" data-i18n="nc_k3">Relapse Risk Modeling</div></div>
+                <div class="case-point"><div class="case-point-k">AES-256</div><div class="case-point-l" data-i18n="nc_k4">Security-minded Design</div></div>
               </div>
-            </div>
-            <div class="col-lg-6">
-              <div class="pf-content">
-                <p class="pf-label" data-i18n="proj2_label">Internship · Trésorerie Générale du Royaume</p>
-                <h3 class="pf-title" data-i18n="proj2_title">SmartPrediction-Audit</h3>
-                <p class="pf-subtitle" data-i18n="proj2_subtitle">Budget Forecasting &amp; Anomaly Detection Platform</p>
-                <p class="pf-desc" data-i18n="proj2_desc">An intelligent budget prediction and audit platform for the public sector, combining statistical rigor, deep learning, and industrialized MLOps deployment. Internal data details remain confidential.</p>
+
+              <div class="case-block">
+                <h4 data-i18n="nc_prob_t">The Problem</h4>
+                <p data-i18n="nc_prob_d">The critical gap in cessation care happens between consultations: cravings are acute, unpredictable, and often unsupported. Generic apps lack clinical linkage, and generic LLMs risk hallucinations and poor privacy handling.</p>
+              </div>
+              <div class="case-block">
+                <h4 data-i18n="nc_sol_t">The Solution</h4>
+                <p data-i18n="nc_sol_d">A closed clinical feedback loop: patient interacts with NeuralCoach → system quantifies psycho-physiological state → AI delivers adapted micro-interventions → clinician sees actionable indicators for treatment adjustment.</p>
+              </div>
+              <div class="case-block">
+                <h4 data-i18n="nc_arch_t">Technical Architecture</h4>
                 <ul class="pf-points">
-                  <li data-i18n="proj2_p1"><strong>Modeling:</strong> Automated arbitration across ARIMA, SARIMAX, VARMA, Prophet, LSTM, GRU using ADF/KPSS, ACF/PACF, AIC, RMSE.</li>
-                  <li data-i18n="proj2_p2"><strong>System:</strong> FastAPI service, Streamlit dashboard, SQLModel persistence, anomaly detection on residual deviations.</li>
-                  <li data-i18n="proj2_p3"><strong>MLOps:</strong> Docker, GitHub Actions CI/CD, structured logging, API security, and production deployment.</li>
+                  <li data-i18n="nc_a1"><strong>Frontend:</strong> React/Vite, premium UX, responsive clinical interface.</li>
+                  <li data-i18n="nc_a2"><strong>Backend:</strong> Java 21 / Spring Boot 3, JWT security, REST API, PostgreSQL/Supabase.</li>
+                  <li data-i18n="nc_a3"><strong>AI Service:</strong> Python FastAPI, LangChain RAG, ChromaDB, Google/Groq LLM integration, document-grounded answers.</li>
+                  <li data-i18n="nc_a4"><strong>ML Vision:</strong> Predictive relapse scoring (IRR) combining NLP sentiment, craving history, stress variation, and SOS frequency.</li>
                 </ul>
-                <div class="skill-tags">
-                  <span>Python</span><span>FastAPI</span><span>Docker</span><span>Keras</span><span>PostgreSQL</span><span>CI/CD</span>
-                </div>
               </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- Smaller projects grid -->
-        <div class="row g-4 mt-2">
-          <div class="col-md-6 reveal">
-            <article class="project-card">
-              <div class="pc-header">
-                <span class="pc-type" data-i18n="proj3_label">Engineering Project</span>
-                <span class="pc-domain">NLP / Data</span>
+              <div class="case-actions">
+                <a href="https://github.com/AymanTN1/NeuralConsult" target="_blank" rel="noopener noreferrer" class="btn btn-primary-glow" data-i18n="nc_repo">View Repository</a>
+                <a href="https://neural-consult-tabac.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" data-i18n="nc_demo">Live Demo</a>
+                <a href="assets/media/documentation_projet_neuralconsult_sevrage.md" class="btn btn-ghost" data-i18n="nc_doc" download>Case Study MD</a>
               </div>
-              <h3 class="pc-title" data-i18n="proj3_title">MercatoPULSE</h3>
-              <p class="pc-sub" data-i18n="proj3_sub">Real-Time Football Transfer Intelligence Platform</p>
-              <p class="pc-desc" data-i18n="proj3_desc">Data platform collecting and processing football transfer intelligence from dynamic sources in near real time, using web scraping, NLP extraction, and API-driven delivery.</p>
-              <div class="skill-tags"><span>Web Scraping</span><span>NLP</span><span>PostgreSQL</span><span>Docker</span><span>Terraform</span></div>
             </article>
           </div>
-          <div class="col-md-6 reveal">
-            <article class="project-card">
-              <div class="pc-header">
-                <span class="pc-type" data-i18n="proj4_label">Systems Project</span>
-                <span class="pc-domain">C / Algorithms</span>
+          <div class="col-lg-5 reveal">
+            <div class="hack-gallery">
+              <img src="assets/media/nc-image82.webp" alt="NeuralConsult presentation slide" class="hack-gal-img" width="1600" height="900" loading="lazy" decoding="async">
+              <div class="hack-gal-row">
+                <img src="assets/media/nc-image45.webp" alt="NeuralConsult platform interface" class="hack-gal-img" width="1600" height="900" loading="lazy" decoding="async">
+                <img src="assets/media/nc-image84.webp" alt="NeuralConsult architecture or workflow" class="hack-gal-img" width="1600" height="900" loading="lazy" decoding="async">
               </div>
-              <h3 class="pc-title" data-i18n="proj4_title">MailInfluence-ONA</h3>
-              <p class="pc-sub" data-i18n="proj4_sub">Organizational Network Analysis &amp; Influence Engine</p>
-              <p class="pc-desc" data-i18n="proj4_desc">A C-based analysis engine modeling organizational communication patterns to surface influence and network structure from email data, emphasizing performance and low-level control.</p>
-              <div class="skill-tags"><span>C</span><span>Data Structures</span><span>Graph Analysis</span><span>Algorithms</span></div>
-            </article>
+              <div class="hack-gal-row">
+                <img src="assets/media/nc-image18.webp" alt="NeuralConsult clinical context" class="hack-gal-img" width="1600" height="900" loading="lazy" decoding="async">
+                <img src="assets/media/nc-image6.webp" alt="NeuralConsult solution overview" class="hack-gal-img" width="1600" height="900" loading="lazy" decoding="async">
+              </div>
+              <p class="hack-gal-note" data-i18n="nc_gallery_note">Visuals extracted from the Code212 project presentation. Full documentation will be expanded as the project evolves.</p>
+            </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section-pad">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <p class="eyebrow" data-i18n="projsec_eyebrow">GitHub Projects</p>
+          <h2 class="section-title" data-i18n="projsec_title">Projects built, shipped, and <span class="text-gradient">continuously improved</span></h2>
+          <p class="section-intro" data-i18n="projsec_intro">A curated selection from my GitHub repositories. Each card links to source code and demos where available; detailed case studies and documentation can be added progressively.</p>
+        </div>
+        <div class="projects-grid">
+
+          <article class="repo-card reveal featured">
+            <div class="repo-top">
+              <span class="pc-type">MLOps / Data</span>
+              <div class="repo-links"><a href="https://github.com/AymanTN1/autoPredictionTGR" target="_blank" rel="noopener noreferrer" class="pc-link">GitHub</a></div>
+            </div>
+            <h3 class="pc-title">SmartPrediction-Audit</h3>
+            <p class="pc-desc">Public-sector budget forecasting and anomaly detection platform with automated model arbitration, FastAPI, Streamlit, Dockerized MLOps, CI/CD, and auditable AI outputs.</p>
+            <div class="skill-tags"><span>Python</span><span>FastAPI</span><span>Streamlit</span><span>Docker</span><span>Keras</span><span>PostgreSQL</span></div>
+          </article>
+          <article class="repo-card reveal featured">
+            <div class="repo-top">
+              <span class="pc-type">Data / NLP</span>
+              <div class="repo-links"><a href="https://github.com/AymanTN1/sports-scraping" target="_blank" rel="noopener noreferrer" class="pc-link">GitHub</a></div>
+            </div>
+            <h3 class="pc-title">MercatoPULSE</h3>
+            <p class="pc-desc">Real-time football transfer intelligence platform aggregating 45+ sources in 4 languages, with semantic deduplication, AI enrichment, REST API, and observability-ready architecture.</p>
+            <div class="skill-tags"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>Groq/Llama</span><span>Docker</span><span>Terraform</span></div>
+          </article>
+          <article class="repo-card reveal">
+            <div class="repo-top">
+              <span class="pc-type">Systems / Algorithms</span>
+              <div class="repo-links"><a href="https://github.com/AymanTN1/mail-influence-ona" target="_blank" rel="noopener noreferrer" class="pc-link">GitHub</a><a href="https://mail-influence-ona.vercel.app" target="_blank" rel="noopener noreferrer" class="pc-link">Demo</a></div>
+            </div>
+            <h3 class="pc-title">MailInfluence-ONA</h3>
+            <p class="pc-desc">High-performance C engine for organizational network analysis from email logs: PageRank, betweenness, community detection, Tarjan SCC, and temporal sliding windows.</p>
+            <div class="skill-tags"><span>C</span><span>Algorithms</span><span>Graph Theory</span><span>Data Structures</span><span>Performance</span></div>
+          </article>
+          <article class="repo-card reveal">
+            <div class="repo-top">
+              <span class="pc-type">Software Engineering</span>
+              <div class="repo-links"><a href="https://github.com/AymanTN1/DarTalib" target="_blank" rel="noopener noreferrer" class="pc-link">GitHub</a></div>
+            </div>
+            <h3 class="pc-title">DarTalib</h3>
+            <p class="pc-desc">Java-based platform project focused on structured application development and domain-oriented software design.</p>
+            <div class="skill-tags"><span>Java</span><span>OOP</span><span>Software Design</span></div>
+          </article>
+          <article class="repo-card reveal">
+            <div class="repo-top">
+              <span class="pc-type">Full-Stack Web</span>
+              <div class="repo-links"><a href="https://github.com/AymanTN1/App-HR-Management" target="_blank" rel="noopener noreferrer" class="pc-link">GitHub</a></div>
+            </div>
+            <h3 class="pc-title">App-HR-Management</h3>
+            <p class="pc-desc">HR management web application developed at DMSI/Ministry of Justice: employees, leaves, missions, meetings, secure auth, MVC architecture, DAO pattern.</p>
+            <div class="skill-tags"><span>PHP</span><span>MySQL</span><span>Bootstrap</span><span>JavaScript</span><span>Vue.js</span><span>MVC</span></div>
+          </article>
+          <article class="repo-card reveal">
+            <div class="repo-top">
+              <span class="pc-type">LegalTech / AI</span>
+              <div class="repo-links"><a href="https://github.com/AymanTN1/qanoun-gpt" target="_blank" rel="noopener noreferrer" class="pc-link">GitHub</a></div>
+            </div>
+            <h3 class="pc-title">Qanoun-GPT</h3>
+            <p class="pc-desc">Moroccan LegalTech platform for sourced legal consultations in Darija/Arabic/French, with decoupled Next.js frontend and Spring Boot hexagonal backend.</p>
+            <div class="skill-tags"><span>Next.js</span><span>TypeScript</span><span>Spring Boot</span><span>PostgreSQL</span><span>Docker</span><span>JWT</span></div>
+          </article>
+          <article class="repo-card reveal">
+            <div class="repo-top">
+              <span class="pc-type">ERP / Full-Stack</span>
+              <div class="repo-links"><a href="https://github.com/AymanTN1/drivingSchool" target="_blank" rel="noopener noreferrer" class="pc-link">GitHub</a><a href="https://driving-school-phi-liard.vercel.app" target="_blank" rel="noopener noreferrer" class="pc-link">Demo</a></div>
+            </div>
+            <h3 class="pc-title">Driving School ERP/CRM</h3>
+            <p class="pc-desc">Full-stack driving school management platform with CRM, planning, finance, HR, AI maintenance insights, CI/CD and security scanning.</p>
+            <div class="skill-tags"><span>Spring Boot</span><span>React</span><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>Redis</span></div>
+          </article>
+          <article class="repo-card reveal">
+            <div class="repo-top">
+              <span class="pc-type">Product / Frontend</span>
+              <div class="repo-links"><a href="https://github.com/AymanTN1/gymflow-saas" target="_blank" rel="noopener noreferrer" class="pc-link">GitHub</a></div>
+            </div>
+            <h3 class="pc-title">GymFlow SaaS</h3>
+            <p class="pc-desc">Premium gym landing and SaaS concept with immersive 3D hero, pricing, dashboard panels, Spring Boot API, and Dockerized deployment.</p>
+            <div class="skill-tags"><span>React</span><span>Three.js</span><span>Spring Boot</span><span>Docker</span><span>REST API</span></div>
+          </article>
         </div>
       </div>
     </section>
