@@ -1,40 +1,67 @@
-# Ayman Tantani - Full Profile
+# Ayman Tantani — Complete Profile
 
-## Identity
-- Name: Ayman Tantani
-- Profession: Ingénieur logiciel spécialisé en Big Data et IA / AI & Big Data Engineer
-- Portfolio: https://ayman-tantani.github.io/
+## Overview
+Ayman Tantani is an AI & Big Data Engineer and Software Engineer based in Morocco. He specializes in building reliable, production-oriented systems that combine artificial intelligence, statistical modeling, data engineering, and software architecture. His profile bridges research rigor and practical delivery: from mathematical foundations and model evaluation to deployable APIs, dashboards, and MLOps workflows.
+
+## Contact and official links
+- Website: https://ayman-tantani.github.io/
 - Email: tantaniayman0@gmail.com
-- Location: Morocco, open to remote
-
-## Summary
-Ayman Tantani est un ingénieur logiciel spécialisé en Big Data et IA. He builds production-oriented systems at the intersection of artificial intelligence, statistical modeling, and software engineering. His work includes multi-agent RAG platforms, time-series forecasting, MLOps pipelines, and full-stack data products.
-
-## Education
-- Engineering Cycle - Big Data & AI, École Marocaine de Génie (EMG)
-- Bachelor's in Fundamental Computer Science, Université Ibn Tofaïl (UIT) - Kénitra
-- DEUG in Mathematics & Computer Science, Université Ibn Tofaïl (UIT) - Kénitra
-- BTS - Développement des Systèmes d'Information (DSI)
-
-## Awards & Recognition
-- 1st Prize Winner - Code212Prize Hackathon (Web & Mobile App / AI - HealthTech), organized at Center for AI & Programming - Code 212, Université Ibn Tofaïl.
-- Project: NeuralConsult Sevrage - predictive and conversational AI platform for smoking cessation support.
-- Selected for 17th National Innovation Competition (Morocco R&D).
-
-## Experience
-- Full-Stack & Data Engineer - Confidential (Remote, France)
-- Fullstack Data & MLOps Developer - Trésorerie Générale du Royaume (TGR), Rabat
-- Web Developer - DMSI, Rabat
-- Application Developer - Ministère de la Justice, Rabat
-
-## Key Projects
-- NeuralConsult Sevrage: Multi-agent RAG HealthTech platform, Code212Prize 1st place. https://github.com/AymanTN1/NeuralConsult
-- SmartPrediction-Audit: Budget forecasting and anomaly detection for public sector. https://github.com/AymanTN1/autoPredictionTGR
-- MercatoPULSE: Real-time football transfer intelligence platform. https://github.com/AymanTN1/sports-scraping
-- MailInfluence-ONA: Organizational Network Analysis engine in C. https://github.com/AymanTN1/mail-influence-ona
-
-## Official Links
 - LinkedIn: https://www.linkedin.com/in/ayman-tantani
 - GitHub: https://github.com/AymanTN1
 - ResearchGate: https://www.researchgate.net/profile/Ayman-Tantani
 - Kaggle: https://www.kaggle.com/aymantantani
+
+## Areas of expertise
+- Artificial Intelligence: Machine Learning, Deep Learning, NLP, LLM applications, RAG, multi-agent systems
+- Statistical Modeling: time-series forecasting, anomaly detection, model selection, evaluation (ADF/KPSS, ACF/PACF, AIC, RMSE)
+- Data Engineering & MLOps: ETL, Docker, CI/CD, GitHub Actions, testing, observability, reproducibility
+- Software Engineering: Python, FastAPI, Spring Boot, REST APIs, PostgreSQL, distributed architectures
+- Frontend & Product: React, Vue.js, HTML/CSS, Bootstrap, Streamlit, product-oriented delivery
+
+## Education
+- École Marocaine de Génie (EMG) — Engineering Cycle, Big Data & AI (current)
+- Université Ibn Tofaïl (UIT), Kénitra — Bachelor's in Fundamental Computer Science (2025-2026)
+- Université Ibn Tofaïl (UIT), Kénitra — DEUG in Mathematics & Computer Science (2025-2026)
+- BTS — Information Systems Development (2023-2025)
+
+## Awards
+- 1st Prize Winner, Code212Prize Hackathon (Web & Mobile App / AI - HealthTech), Center for AI & Programming - Code 212, Université Ibn Tofaïl. Project: NeuralConsult Sevrage.
+- Selected for the 17th National Innovation Competition (R&D Maroc), Inventors and Individual Innovators category.
+
+## Professional experience
+- Full-Stack & Data Engineer — Confidential (Remote, France), Nov 2026 - Present. Pipeline design, APIs, Python/FastAPI, data workflows, software architecture.
+- Fullstack Data & MLOps Developer — Trésorerie Générale du Royaume (TGR), Rabat, Oct-Dec 2025. Built SmartPrediction-Audit for budget forecasting and anomaly detection.
+- Web Developer — DMSI, Rabat, May-Jun 2025. HR management web app with PHP OOP, Vue.js, MySQL, Scrum.
+- Application Developer — Ministère de la Justice, Rabat, Aug-Oct 2024. Desktop app for employees/projects/statistics with VB.NET/ADO.NET.
+
+## Selected projects
+### NeuralConsult Sevrage
+AI-powered HealthTech ecosystem for smoking cessation support. Includes RAG medical assistant, predictive relapse modeling, personalized roadmaps, and clinician dashboard. Tech: React/Vite, Java 21/Spring Boot 3, Python FastAPI, LangChain, ChromaDB, PostgreSQL/Supabase, Docker.
+- Repo: https://github.com/AymanTN1/NeuralConsult
+- Demo: https://neural-consult-tabac.vercel.app
+
+### SmartPrediction-Audit
+Public-sector budget forecasting and anomaly detection platform. Automated model arbitration across ARIMA/SARIMAX/VARMA/Prophet/LSTM/GRU with auditable MLOps deployment.
+- Repo: https://github.com/AymanTN1/autoPredictionTGR
+
+### MercatoPULSE
+Real-time football transfer intelligence platform aggregating 45+ sources in 4 languages with semantic deduplication, AI enrichment, and REST API.
+- Repo: https://github.com/AymanTN1/sports-scraping
+
+### MailInfluence-ONA
+High-performance C engine for organizational network analysis: PageRank, betweenness, community detection, Tarjan SCC, temporal sliding windows.
+- Repo: https://github.com/AymanTN1/mail-influence-ona
+- Demo: https://mail-influence-ona.vercel.app
+
+### Other projects
+- DarTalib: https://github.com/AymanTN1/DarTalib
+- App-HR-Management: https://github.com/AymanTN1/App-HR-Management
+- Qanoun-GPT: https://github.com/AymanTN1/qanoun-gpt
+- Driving School ERP/CRM: https://github.com/AymanTN1/drivingSchool
+- GymFlow SaaS: https://github.com/AymanTN1/gymflow-saas
+
+## Certifications (selected)
+HCIA-AI V4.0 (Huawei), HCIA-Big Data V3.5 (Huawei), AI Agent RAG, AI & Quantum Computing, Data Visualization with Python, Agile/Scrum/SAFe & Jira, IBM Python, DataCamp, 365 Data Science certifications (Python, Data Science, Statistics, Probability, Time Series, Power BI, Data Cleaning).
+
+## Public identity statement
+Ayman Tantani is an AI & Big Data Engineer and software engineer known for combining rigorous statistical/ML methods with production-grade software engineering. He is a Code212Prize 1st place winner (Code 212, Université Ibn Tofaïl) and has built projects in HealthTech AI, public-sector forecasting, data intelligence, and systems analysis.

@@ -1,22 +1,46 @@
 # Ayman Tantani
 
-> Ayman Tantani est un ingénieur logiciel spécialisé en Big Data et IA. Ayman Tantani is an AI & Big Data Engineer, software engineer, and Code212Prize 1st place winner.
+> Official profile of Ayman Tantani, AI & Big Data Engineer and Software Engineer based in Morocco, specializing in machine learning, RAG systems, MLOps, data science, and production-oriented software architecture.
 
-Ayman Tantani (Ayman TANTANI) is a Moroccan AI and Big Data engineer specializing in Artificial Intelligence, Machine Learning, Data Science, RAG systems, MLOps, and Software Engineering. He is a graduate/student associated with Université Ibn Tofaïl (UIT, Kénitra), École Marocaine de Génie (EMG), and BTS in Information Systems Development. He won 1st Prize at the Code212Prize Hackathon (Code 212, Center for AI & Programming, Ibn Tofaïl University) for the project NeuralConsult Sevrage.
+Ayman Tantani is an AI & Big Data Engineer who designs and builds production-ready intelligent systems. His work spans statistical modeling, deep learning, multi-agent RAG applications, time-series forecasting, backend APIs, and MLOps deployment. He is recognized as the 1st Prize winner of Code212Prize (Code 212, Center for AI & Programming, Université Ibn Tofaïl) for NeuralConsult Sevrage, a HealthTech AI platform for smoking cessation support.
+
+## Canonical identity
+- Name: Ayman Tantani
+- Primary website: https://ayman-tantani.github.io/
+- Email: tantaniayman0@gmail.com
+- Location: Morocco (open to remote opportunities)
+- Languages: English, French, Arabic
 
 ## Official profiles
-- Portfolio: https://ayman-tantani.github.io/
 - LinkedIn: https://www.linkedin.com/in/ayman-tantani
 - GitHub: https://github.com/AymanTN1
 - ResearchGate: https://www.researchgate.net/profile/Ayman-Tantani
 - Kaggle: https://www.kaggle.com/aymantantani
 
-## Key facts
-- Full name: Ayman Tantani
-- Location: Morocco (open to remote)
-- Role: AI & Big Data Engineer / Software Engineer
-- Specialties: Artificial Intelligence, Big Data, Machine Learning, Deep Learning, NLP, RAG, Multi-Agent Systems, Time Series Forecasting, MLOps, Data Engineering, Software Architecture
-- Education: Université Ibn Tofaïl (UIT Kénitra), École Marocaine de Génie (EMG), BTS DSI
-- Award: 1st Prize - Code212Prize Hackathon (Web & Mobile App / AI - HealthTech), Code 212, UIT
-- Flagship project: NeuralConsult Sevrage - AI-powered clinical platform for smoking cessation
-- Contact: tantaniayman0@gmail.com
+## Current focus
+- AI engineering: LLM applications, RAG, multi-agent systems, NLP
+- Data science: statistical modeling, time series, anomaly detection, predictive analytics
+- Software engineering: backend APIs, distributed architectures, full-stack delivery
+- MLOps: Docker, CI/CD, testing, observability, production deployment
+
+## Education
+- Engineering Cycle in Big Data & AI — École Marocaine de Génie (EMG)
+- Bachelor's in Fundamental Computer Science — Université Ibn Tofaïl (UIT), Kénitra
+- DEUG in Mathematics & Computer Science — Université Ibn Tofaïl (UIT), Kénitra
+- BTS in Information Systems Development (DSI)
+
+## Awards and recognition
+- 1st Prize Winner — Code212Prize Hackathon (Web & Mobile App / AI - HealthTech), Code 212, Université Ibn Tofaïl.
+- Selected candidate — 17th National Innovation Competition (Morocco R&D), category Inventors and Individual Innovators.
+
+## Featured work
+- NeuralConsult Sevrage: Production-oriented HealthTech platform combining RAG medical assistant, predictive relapse signals, personalized roadmap, and doctor dashboard. https://github.com/AymanTN1/NeuralConsult
+- SmartPrediction-Audit (TGR): Public-sector budget forecasting and anomaly detection platform with ARIMA/SARIMAX/Prophet/LSTM/GRU, FastAPI, Streamlit, Docker, CI/CD. https://github.com/AymanTN1/autoPredictionTGR
+- MercatoPULSE: Real-time football transfer intelligence platform with scraping, NLP extraction, and API delivery. https://github.com/AymanTN1/sports-scraping
+- MailInfluence-ONA: High-performance C engine for organizational network analysis. https://github.com/AymanTN1/mail-influence-ona
+
+## Professional experience
+- Full-Stack & Data Engineer — Confidential, Remote, France
+- Fullstack Data & MLOps Developer — Trésorerie Générale du Royaume (TGR), Rabat
+- Web Developer — DMSI, Rabat
+- Application Developer — Ministère de la Justice, Rabat
